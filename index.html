@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELITE ARENA • Free Fire & eFootball Community</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; }
+        .game-font { font-family: 'Press Start 2P', sans-serif; }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?w=1920') center/cover no-repeat;
+        }
+        
+        .neon-text {
+            text-shadow: 0 0 20px #22d3ee, 0 0 40px #22d3ee;
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full bg-black/90 backdrop-blur-md z-50 border-b border-cyan-500/30">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-gradient-to-br from-cyan-400 to-purple-600 rounded-xl flex items-center justify-center text-3xl">⚔️</div>
+                <h1 class="text-3xl font-bold game-font tracking-widest neon-text">ELITE ARENA</h1>
+            </div>
+            <div class="flex gap-8 text-sm font-medium">
+                <a href="#freefire" class="hover:text-cyan-400 transition">FREE FIRE</a>
+                <a href="#efootball" class="hover:text-cyan-400 transition">eFOOTBALL</a>
+                <a href="#tournaments" class="hover:text-cyan-400 transition">TOURNAMENTS</a>
+                <a href="#join" class="hover:text-cyan-400 transition">JOIN US</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-6xl md:text-8xl font-bold game-font tracking-widest mb-6 neon-text">
+                ELITE ARENA
+            </h1>
+            <p class="text-3xl md:text-5xl text-cyan-300 mb-8">Free Fire &amp; eFootball Community</p>
+            <p class="text-xl max-w-2xl mx-auto text-zinc-300 mb-12">
+                Battle. Compete. Win. Con#nect with real gamers in Osun and beyond.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="#join" class="px-10 py-5 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-2xl font-bold text-xl hover:scale-110 transition">
+                    JOIN THE COMMUNITY
+                </a>
+                <a href="#tournaments" class="px-10 py-5 border-2 border-white/70 rounded-2xl font-bold text-xl hover:bg-white/10 transition">
+                    UPCOMING TOURNAMENTS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 game-font">CHOOSE YOUR BATTLE</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Free Fire -->
+                <div id="freefire" class="bg-zinc-900 rounded-3xl overflow-hidden border border-orange-500/30">
+                    <div class="h-80 bg-gradient-to-br from-orange-600 to-red-600 flex items-center justify-center text-9xl">
+                        🔥
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-4xl font-bold mb-4">FREE FIRE</h3>
+                        <p class="text-zinc-400 mb-8">Squad battles, ranked push, custom rooms &amp; daily tournaments.</p>
+                        <a href="https://chat.whatsapp.com/IxKBen3wd6X8Tcbxe335cW" target="_blank"
+                           class="block w-full text-center bg-orange-600 hover:bg-orange-700 py-5 rounded-2xl font-bold text-lg transition">
+                            JOIN FREE FIRE WHATSAPP GROUP →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- eFootball -->
+                <div id="efootball" class="bg-zinc-900 rounded-3xl overflow-hidden border border-cyan-500/30">
+                    <div class="h-80 bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center text-9xl">
+                        ⚽
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-4xl font-bold mb-4">eFOOTBALL</h3>
+                        <p class="text-zinc-400 mb-8">1v1, Divisions, Dream Team, Friendly Matches &amp; Weekly Leagues.</p>
+                        <a href="https://chat.whatsapp.com/BUj5jLMlsHN4Tmjgt3QKE3" target="_blank"
+                           class="block w-full text-center bg-cyan-600 hover:bg-cyan-700 py-5 rounded-2xl font-bold text-lg transition">
+                            JOIN eFOOTBALL WHATSAPP GROUP →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tournaments -->
+    <section id="tournaments" class="py-24 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-4 game-font">TOURNAMENTS &amp; EVENTS</h2>
+            <p class="text-center text-zinc-400 mb-16">Compete • Win Prizes • Gain Glory</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-black/50 border border-white/10 rounded-3xl p-8 text-center">
+                    <h4 class="text-orange-400 font-bold mb-2">THIS WEEKEND</h4>
+                    <h3 class="text-2xl font-bold mb-4">FREE FIRE BOOYAH CUP</h3>
+                    <p class="text-zinc-400 mb-6">Squad Tournament</p>
+                    <button onclick="alert('Registration opens soon! Join WhatsApp group for updates.')" 
+                            class="w-full py-4 bg-orange-600 rounded-2xl font-bold">Register Now</button>
+                </div>
+                
+                <div class="bg-black/50 border border-white/10 rounded-3xl p-8 text-center">
+                    <h4 class="text-cyan-400 font-bold mb-2">EVERY WEDNESDAY</h4>
+                    <h3 class="text-2xl font-bold mb-4">eFOOTBALL 1v1 LEAGUE</h3>
+                    <p class="text-zinc-400 mb-6">Divisions + Promotion Matches</p>
+                    <button onclick="alert('Join the eFootball WhatsApp group for fixtures and registration!')" 
+                            class="w-full py-4 bg-cyan-600 rounded-2xl font-bold">Join League</button>
+                </div>
+                
+                <div class="bg-black/50 border border-white/10 rounded-3xl p-8 text-center">
+                    <h4 class="text-purple-400 font-bold mb-2">MONTHLY</h4>
+                    <h3 class="text-2xl font-bold mb-4">ELITE ARENA CHAMPIONSHIP</h3>
+                    <p class="text-zinc-400 mb-6">Free Fire + eFootball Combined Event</p>
+                    <button onclick="alert('Biggest event of the month! Stay tuned in both groups.')" 
+                            class="w-full py-4 bg-purple-600 rounded-2xl font-bold">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Community -->
+    <section id="join" class="py-24">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold mb-8 game-font">JOIN THE ELITE</h2>
+            <p class="text-2xl text-zinc-300 mb-12">Be part of the most active gaming community in Lagos</p>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-2xl mx-auto">
+                <a href="https://chat.whatsapp.com/IxKBen3wd6X8Tcbxe335cW" target="_blank"
+                   class="block bg-gradient-to-br from-orange-500 to-red-600 p-10 rounded-3xl hover:scale-105 transition group">
+                    <div class="text-6xl mb-6">🔥</div>
+                    <h3 class="text-3xl font-bold mb-2">FREE FIRE SQUAD</h3>
+                    <p class="text-orange-100">Join 500+ active players</p>
+                </a>
+                
+                <a href="https://chat.whatsapp.com/BUj5jLMlsHN4Tmjgt3QKE3" target="_blank"
+                   class="block bg-gradient-to-br from-cyan-500 to-blue-600 p-10 rounded-3xl hover:scale-105 transition group">
+                    <div class="text-6xl mb-6">⚽</div>
+                    <h3 class="text-3xl font-bold mb-2">eFOOTBALL CREW</h3>
+                    <p class="text-cyan-100">Join competitive players</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-2xl font-bold game-font mb-4">ELITE ARENA</p>
+            <p class="text-zinc-500">Osun Gaming Community • Made for Gamers, by Olaitan Ayobami</p>
+            <p class="mt-8 text-sm text-zinc-600">© 2026 • Let's keep the grind alive!</p>
+        </div>
+    </footer>
+
+</body>
+</html>
